@@ -135,7 +135,7 @@ This is a research prototype. All user data is anonymized for research purposes.
 
 ## License
 
-[Specify your license here]
+MIT
 
 ## Contributors
 
@@ -143,7 +143,7 @@ Group 10 - MUST Computer Science Department
 
 ## Support
 
-For issues or questions, contact: [your-contact-info]
+For issues or questions, contact: txe-012-22@must.ac.mw
 
 ---
 
